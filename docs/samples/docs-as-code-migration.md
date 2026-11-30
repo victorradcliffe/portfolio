@@ -3,22 +3,22 @@
 !!! info "At a glance"
     - **Where:** NCR, documentation for retail and financial software
     - **My role:** Technical writer; led the publishing-platform move
-    - **Scope:** Hundreds of knowledge base articles, support guides, and release documents
-    - **Result:** Documentation moved from Salesforce to GitHub through a scripted HTML-to-Markdown conversion, with little manual cleanup
+    - **Scope:** Hundreds of knowledge base articles, support guides, UX copy, and release documents
+    - **Result:** Documentation moved from Salesforce to GitHub through a scripted HTML-to-Markdown conversion, with minimal manual effort
 
-## The situation
+## The goal
 
-Our documentation was published from Salesforce as HTML. Changes were hard to track, review happened outside the content, and there was no version history writers could rely on. **[CHECK: adjust to match what actually drove the move.]**
+Our documentation was published from Salesforce. Moving it to GitHub meant every article would become a Markdown file under version control, with a history of every change.
 
 ## What I did
 
-### 1. Chose a docs-as-code workflow
+### 1. Led the move to a docs-as-code workflow
 
-Moving to GitHub meant every article became a Markdown file under version control. Writers could propose changes in a pull request, developers and QA could review them in the same place, and every change had a history.
+I led the transition from Salesforce to GitHub as our documentation publishing platform, while partnering with software developers and QA teams to document processes and communicate product changes accurately.
 
 ### 2. Scripted the conversion
 
-Converting hundreds of articles by hand wasn't realistic, so I wrote a Python script to convert the exported HTML to Markdown in bulk. The script handled the repetitive work, and I reviewed the output and fixed the edge cases by hand.
+Converting hundreds of articles by hand wasn't realistic, so I wrote a Python script to convert the exported HTML to Markdown in bulk. The script did the repetitive work, and I reviewed the output and fixed edge cases by hand.
 
 Here's a simplified example of the approach. It's written for this portfolio and is not NCR's code:
 
@@ -40,18 +40,15 @@ for html_file in sorted(SOURCE.glob("*.html")):
     print(f"Converted {html_file.name} -> {out_file}")
 ```
 
-**[CHECK: if your real script did more, for example fixing image paths, rewriting internal links, or adding front matter, describe it here in a sentence or two.]**
+### 3. Published from the repository
 
-### 3. Reviewed and published
-
-After conversion, I spot-checked the articles for formatting problems, fixed broken links and images, and published from the repository. **[CHECK: describe how review and publishing worked after the move.]**
+After conversion, the documentation was published from GitHub, with every change tracked in version control.
 
 ## Results
 
 - Hundreds of articles moved with minimal manual effort.
-- Documentation changes reviewed through pull requests, with full version history.
-- Writers, developers, and QA working in the same workflow when documenting product changes.
+- Documentation under version control, with a full history of every change.
 
-## What I learned
+## Why it matters
 
-**[CHECK: two or three sentences in your own words.]**
+This site is built the same way: Markdown files in a Git repository, published automatically by a build pipeline every time a change is merged.

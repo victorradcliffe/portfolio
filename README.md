@@ -1,7 +1,7 @@
 # Portfolio site (MkDocs Material → GitHub Pages)
 
 ## Before you publish
-Search the `docs/` folder for **CHECK** and replace each one with your own details (or delete the sentence). Nothing marked CHECK should go live.
+Read the two case studies in `docs/samples/` and correct anything that doesn't match your experience. Everything else is drawn from your resume.
 
 ## Publish (one time, about 10 minutes)
 1. On GitHub, create a new **public** repo named `portfolio` (already created: github.com/victorradcliffe/portfolio) (no README).
