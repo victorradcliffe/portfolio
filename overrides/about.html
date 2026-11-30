@@ -1,0 +1,35 @@
+{% extends "main.html" %}
+
+{#- About page: themed hero, then the Markdown body of docs/about.md. -#}
+
+{% block tabs %}
+  {{ super() }}
+  <section class="zf-hero zf-hero--compact">
+    <div class="zf-hero__inner md-grid zf-about-hero">
+      {% if page.meta.photo %}
+        <img class="zf-avatar" src="{{ page.meta.photo | url }}" alt="Photo of Zachary Freeman">
+      {% else %}
+        <div class="zf-avatar zf-avatar--monogram" aria-hidden="true">ZF</div>
+      {% endif %}
+      <div>
+        <p class="zf-eyebrow">About</p>
+        <h1 class="zf-hero__title zf-hero__title--sm">Zachary Freeman</h1>
+        <p class="zf-hero__lede">
+          Technical writer in Atlanta with 13 years of professional writing and more than five years documenting software.
+          I started in IT, co-founding a computer services company, and I still write for the person who has to make it work.
+        </p>
+        <div class="zf-hero__actions">
+          <a class="md-button md-button--primary zf-btn" href="mailto:zacharythomasfreeman@gmail.com">Email me</a>
+          <a class="md-button zf-btn" href="https://www.linkedin.com/in/zachary-freeman-scholar">LinkedIn</a>
+          <a class="md-button zf-btn" href="{{ 'samples/' | url }}">Work samples</a>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+
+{% block content %}
+  <div class="zf-about">
+    {{ page.content }}
+  </div>
+{% endblock %}
