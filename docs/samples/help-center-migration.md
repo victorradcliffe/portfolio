@@ -13,9 +13,9 @@ Owl Practice Suite's help center serves clinicians, office staff, and internal t
 
 ## What I did
 
-### 1. Evaluated the tools
+### 1. Evaluated and chose the platform
 
-Before the move, I researched and evaluated knowledge base platforms and chose the tooling the help center runs on today.
+Before the move, I researched and evaluated knowledge base platforms and chose Helpjuice.
 
 ### 2. Organized content around what readers are trying to do
 
