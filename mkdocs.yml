@@ -4,22 +4,29 @@ site_author: Zachary Freeman
 site_url: https://victorradcliffe.github.io/portfolio/
 theme:
   name: material
+  custom_dir: overrides
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    logo: material/feather
   features:
     - navigation.instant
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - content.code.copy
     - search.highlight
   palette:
     - scheme: default
-      primary: deep purple
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - scheme: slate
-      primary: deep purple
-      accent: indigo
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
@@ -40,6 +47,8 @@ markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.details
+extra_css:
+  - stylesheets/extra.css
 extra:
   social:
     - icon: fontawesome/brands/linkedin

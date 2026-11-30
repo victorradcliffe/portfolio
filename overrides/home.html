@@ -1,0 +1,86 @@
+{% extends "main.html" %}
+
+{#- Full-width landing page. Content lives here; docs/index.md only selects this template. -#}
+
+{% block tabs %}
+  {{ super() }}
+
+  <section class="zf-hero">
+    <div class="zf-hero__inner md-grid">
+      <p class="zf-eyebrow">Technical Writer · Atlanta · Open to remote</p>
+      <h1 class="zf-hero__title">I build documentation people can <span class="zf-highlight">find, trust, and act on.</span></h1>
+      <p class="zf-hero__lede">
+        Knowledge bases, documentation platforms, and docs-as-code for healthcare SaaS and enterprise software,
+        drawing on more than five years at Owl Practice Suite, Microsoft, Google Fiber, NCR, and Ricoh.
+      </p>
+      <div class="zf-hero__actions">
+        <a href="{{ 'samples/' | url }}" class="md-button md-button--primary zf-btn">View my work</a>
+        <a href="{{ 'about/' | url }}" class="md-button zf-btn zf-btn--ghost">About me</a>
+      </div>
+
+      <dl class="zf-stats">
+        <div><dt>97%</dt><dd>Solution Quality Index on Owl Practice Suite's help-center searches</dd></div>
+        <div><dt>3</dt><dd>documentation platform moves led (one in progress)</dd></div>
+        <div><dt>100s</dt><dd>of articles migrated to GitHub with a Python script</dd></div>
+        <div><dt>13 yrs</dt><dd>of professional writing</dd></div>
+      </dl>
+    </div>
+  </section>
+{% endblock %}
+
+{% block content %}
+  <section class="zf-section">
+    <h2 class="zf-section__title">Featured work</h2>
+    <p class="zf-section__intro">Case studies on how I plan, structure, and move documentation, and what changed for readers.</p>
+
+    <div class="zf-cards">
+      <a class="zf-card" href="{{ 'samples/help-center-migration/' | url }}">
+        <span class="zf-card__kicker">Case study · Healthcare SaaS</span>
+        <h3>Help-center platform migration</h3>
+        <p>I chose the platform, designed a task-based information architecture, set formatting standards, and added AI-powered search across three product lines.</p>
+        <ul class="zf-tags"><li>Information architecture</li><li>Content standards</li><li>QA</li><li>AI search</li></ul>
+        <span class="zf-card__more">Read the case study →</span>
+      </a>
+
+      <a class="zf-card" href="{{ 'samples/docs-as-code-migration/' | url }}">
+        <span class="zf-card__kicker">Case study · Enterprise software</span>
+        <h3>Moving documentation to GitHub</h3>
+        <p>I led the move from Salesforce to GitHub, scripting a bulk HTML-to-Markdown conversion that migrated hundreds of articles.</p>
+        <ul class="zf-tags"><li>Docs-as-code</li><li>Python</li><li>Git</li><li>Markdown</li></ul>
+        <span class="zf-card__more">Read the case study →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="zf-section">
+    <h2 class="zf-section__title">What I bring</h2>
+    <div class="zf-grid3">
+      <div class="zf-feature">
+        <h3>Own the whole system</h3>
+        <p>Structure, standards, review cycles, and the platform the docs live on. I use search data and analytics to decide what to fix first.</p>
+      </div>
+      <div class="zf-feature">
+        <h3>Docs-as-code</h3>
+        <p>Markdown, command-line Git, pull-request review, and the Linux shell. This site is built and published the same way.</p>
+      </div>
+      <div class="zf-feature">
+        <h3>Regulated audiences</h3>
+        <p>HIPAA-regulated healthcare software for clinical, technical, and non-technical readers, plus NIST and FedRAMP security training.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="zf-section zf-companies">
+    <p>Previously documenting software at</p>
+    <ul><li>Owl Practice Suite</li><li>Microsoft</li><li>Google Fiber</li><li>NCR</li><li>Ricoh</li></ul>
+  </section>
+
+  <section class="zf-cta">
+    <h2>Let's talk</h2>
+    <p>I'm looking for remote technical writing, knowledge management, and content design roles.</p>
+    <div class="zf-hero__actions">
+      <a class="md-button md-button--primary zf-btn" href="mailto:zacharythomasfreeman@gmail.com">Email me</a>
+      <a class="md-button zf-btn zf-btn--ghost-dark" href="https://www.linkedin.com/in/zachary-freeman-scholar">LinkedIn</a>
+    </div>
+  </section>
+{% endblock %}
