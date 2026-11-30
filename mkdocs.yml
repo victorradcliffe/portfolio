@@ -1,0 +1,46 @@
+site_name: Zachary Freeman · Technical Writer
+site_description: Portfolio of Zachary Freeman, technical writer — knowledge bases, documentation platforms, docs-as-code.
+site_author: Zachary Freeman
+site_url: https://victorradcliffe.github.io/portfolio/
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+nav:
+  - Home: index.md
+  - Work samples:
+      - samples/index.md
+      - "Case study: Help-center platform migration": samples/help-center-migration.md
+      - "Case study: Moving docs to GitHub": samples/docs-as-code-migration.md
+  - About: about.md
+markdown_extensions:
+  - admonition
+  - md_in_html
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/zachary-freeman-scholar

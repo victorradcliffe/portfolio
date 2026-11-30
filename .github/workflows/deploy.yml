@@ -1,0 +1,18 @@
+# Publishes the site to GitHub Pages on every push to main.
+# One-time setup: repo Settings → Pages → Source: "Deploy from a branch" → Branch: gh-pages / (root).
+name: Publish site
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: pip install "mkdocs<2" mkdocs-material   # pinned: MkDocs 2.0 breaks Material
+      - run: mkdocs gh-deploy --force
