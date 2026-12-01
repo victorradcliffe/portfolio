@@ -77,7 +77,7 @@ I wrote and translated operations manuals, knowledge base articles, and engineer
 </div>
 
 <h2 class="zf-section__title">Supplemental experience</h2>
-<p class="zf-section__intro">Before technical writing became my full-time work, I ran an IT business, wrote for clients across many industries, and supported customers on the help desk. Each still shapes how I write documentation.</p>
+<p class="zf-section__intro">Before technical writing became my full-time work, I ran an IT business, wrote for clients across many industries, and repaired hardware and supported customers in IT shops and on the help desk. Each still shapes how I write documentation.</p>
 
 <div class="zf-edu" markdown>
 
@@ -104,10 +104,10 @@ I co-founded and grew a computer services business serving law firms, healthcare
 <div class="zf-edu-card" markdown>
 <span class="zf-card__kicker">2005 – 2009</span>
 
-### Help desk and computer repair
-I supported BellSouth DSL customers on the help desk and worked as a computer repair technician, troubleshooting hardware, software, and connectivity problems.
+### Computer repair and help desk
+I worked as a repair technician in brick-and-mortar IT shops, including Shiver Computers and Albany Computer, diagnosing and fixing all kinds of hardware: desktops, laptops, mobile devices, printers, plotters, servers, and more. I also supported BellSouth DSL customers on the help desk, troubleshooting connectivity, hardware, and software problems over the phone.
 
-<p class="zf-supp-takeaway">Years on the other end of the support line showed me what people actually need from a help article.</p>
+<p class="zf-supp-takeaway">Years at the repair bench and on the support line taught me how the hardware actually works and what people need from a help article.</p>
 </div>
 
 </div>
