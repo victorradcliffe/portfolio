@@ -15,4 +15,4 @@ jobs:
         with:
           python-version: "3.x"
       - run: pip install "mkdocs<2" mkdocs-material   # pinned: MkDocs 2.0 breaks Material
-      - run: mkdocs gh-deploy --force
+      - run: mkdocs gh-deploy --force --no-history   # publish branch keeps only the latest build
