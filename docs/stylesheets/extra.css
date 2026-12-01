@@ -259,6 +259,13 @@
 .md-typeset .zf-edu-card h3 { margin: 0.4rem 0 0.3rem; font-size: 0.95rem; font-weight: 700; }
 .md-typeset .zf-edu-card p { margin: 0.3rem 0 0; font-size: 0.74rem; line-height: 1.6; }
 
+.md-typeset .zf-edu-card p.zf-supp-takeaway {
+  margin-top: 0.8rem; padding-top: 0.7rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  font-style: italic; color: var(--md-default-fg-color--light);
+}
+.md-typeset .zf-edu-card .zf-tl-sub { margin-top: 0; }
+
 /* Skills */
 .zf-skillgroups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2rem; margin-top: 1rem; }
 .md-typeset .zf-skillgroups h4 { margin: 0 0 0.5rem; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--md-default-fg-color--light); }

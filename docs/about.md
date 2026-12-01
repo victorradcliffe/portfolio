@@ -45,6 +45,16 @@ I created knowledge base articles, training materials, and support content for p
 </div>
 
 <div class="zf-tl-item" markdown>
+<div class="zf-tl-meta"><span class="zf-tl-date">Jun 2022 – Dec 2022</span></div>
+<div class="zf-tl-body" markdown>
+### Ventiv
+<p class="zf-tl-sub">Marketing copywriter · enterprise software</p>
+
+I developed marketing content and advised on messaging and branding that supported go-to-market goals. I combined technical documentation and sales materials into cohesive content packages, so prospects got an accurate picture of the product in one place, and I translated marketing copy into Japanese.
+</div>
+</div>
+
+<div class="zf-tl-item" markdown>
 <div class="zf-tl-meta"><span class="zf-tl-date">Jul 2021 – Jun 2022</span></div>
 <div class="zf-tl-body" markdown>
 ### NCR
@@ -64,19 +74,43 @@ I wrote and translated operations manuals, knowledge base articles, and engineer
 </div>
 </div>
 
-<div class="zf-tl-item" markdown>
-<div class="zf-tl-meta"><span class="zf-tl-date">2010 – 2013</span></div>
-<div class="zf-tl-body" markdown>
+</div>
+
+<h2 class="zf-section__title">Supplemental experience</h2>
+<p class="zf-section__intro">Before technical writing became my full-time work, I ran an IT business, wrote for clients across many industries, and supported customers on the help desk. Each still shapes how I write documentation.</p>
+
+<div class="zf-edu" markdown>
+
+<div class="zf-edu-card" markdown>
+<span class="zf-card__kicker">2013 – 2020</span>
+
+### Freelance writer and content strategist
+I wrote articles, UX copy, marketing materials, scripts, and technical documentation across technology, legal, political, and entertainment subjects. I also planned multi-channel content strategies, built content inventories and tagging plans, and published with HTML, CSS, and SEO best practices.
+
+<p class="zf-supp-takeaway">Writing for a new audience every month taught me to learn a subject quickly and match the reader's level.</p>
+</div>
+
+<div class="zf-edu-card" markdown>
+<span class="zf-card__kicker">2010 – 2013</span>
+
 ### NeoVoxx Computers
 <p class="zf-tl-sub">Co-founder and co-owner · IT services</p>
 
 I co-founded and grew a computer services business serving law firms, healthcare providers, government offices, and private-sector clients. I applied DevSecOps practices to our clients' development and IT operations and delivered cybersecurity training that followed NIST and FedRAMP guidelines.
+
+<p class="zf-supp-takeaway">Running IT for regulated clients means I understand the systems and the compliance requirements I document.</p>
 </div>
+
+<div class="zf-edu-card" markdown>
+<span class="zf-card__kicker">2005 – 2009</span>
+
+### Help desk and computer repair
+I supported BellSouth DSL customers on the help desk and worked as a computer repair technician, troubleshooting hardware, software, and connectivity problems.
+
+<p class="zf-supp-takeaway">Years on the other end of the support line showed me what people actually need from a help article.</p>
 </div>
 
 </div>
-
-<p class="zf-also"><strong>Also:</strong> marketing copywriter at Ventiv (2022), where I combined technical and sales content and translated copy into Japanese; freelance writer and content strategist (2013–2020), covering UX copy, HTML and CSS publishing, SEO, and content inventories; and help-desk support for BellSouth DSL customers and computer repair (2005–2009).</p>
 
 <h2 class="zf-section__title">Education and research</h2>
 
