@@ -113,6 +113,7 @@
   background: linear-gradient(90deg, #fff, #c4b5fd);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
+.zf-stats dt { overflow-wrap: anywhere; }
 .zf-stats dd { margin: 0.25rem 0 0; font-size: 0.68rem; line-height: 1.45; color: rgba(255,255,255,0.75); }
 
 /* ---------- Home sections ---------- */
