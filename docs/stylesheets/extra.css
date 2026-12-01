@@ -312,3 +312,11 @@ a.zf-back, .md-typeset a.zf-back { display: table; }
 .zf-card--soon { display: flex; flex-direction: column; padding: 1.4rem; border: 1px dashed var(--md-default-fg-color--lighter); border-radius: 1rem; opacity: 0.8; }
 .md-typeset .zf-card--soon h3 { margin: 0.5rem 0 0.4rem; font-size: 1.05rem; font-weight: 700; }
 .md-typeset .zf-card--soon p { margin: 0 0 0.9rem; font-size: 0.78rem; line-height: 1.6; }
+.md-typeset p.zf-also-intro { margin-top: 1.4rem; }
+/* Bilingual side-by-side */
+.zf-bilingual { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 1rem 0; }
+.zf-bilingual > div { padding: 1.1rem 1.3rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.8rem; }
+.zf-bilingual > div:first-child { background: linear-gradient(180deg, rgba(124,58,237,0.06), transparent 40%); }
+.md-typeset .zf-bilingual h4 { margin-top: 0; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--md-accent-fg-color); }
+.md-typeset .zf-bilingual p, .md-typeset .zf-bilingual li { font-size: 0.76rem; line-height: 1.75; }
+@media screen and (max-width: 60em) { .zf-bilingual { grid-template-columns: 1fr; } }
