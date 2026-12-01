@@ -148,5 +148,5 @@ I presented this research at the 34th SouthEastern Undergraduate Sociology Sympo
   <div><h4>Docs-as-code</h4><ul class="zf-tags"><li>Markdown</li><li>Git</li><li>GitHub</li><li>Linux shell</li><li>Python</li><li>HTML &amp; CSS</li><li>MkDocs</li></ul></div>
   <div><h4>Platforms</h4><ul class="zf-tags"><li>Zendesk</li><li>Helpjuice</li><li>HubSpot</li><li>Salesforce</li><li>Confluence</li><li>Jira</li><li>Azure DevOps</li><li>SharePoint</li></ul></div>
   <div><h4>AI</h4><ul class="zf-tags"><li>Claude</li><li>Microsoft Copilot</li><li>Google AI tools</li><li>AI-powered search</li></ul></div>
-  <div><h4>Languages</h4><ul class="zf-tags"><li>Japanese (including translation)</li><li>Chinese (Mandarin)</li><li>American Sign Language</li></ul></div>
+  <div><h4>Languages</h4><ul class="zf-tags"><li>Japanese</li><li>Chinese (Mandarin)</li><li>American Sign Language</li></ul></div>
 </div>
