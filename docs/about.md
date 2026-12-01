@@ -17,9 +17,9 @@ hide:
 ### Owl Practice Suite
 <p class="zf-tl-sub">Healthcare SaaS · practice-management and EHR software</p>
 
-I own the customer-facing and internal documentation for three product lines: OPS EHR, Zencare, and Reimbursify. I chose Helpjuice and led the help center's migration from HubSpot, redesigning its information architecture, formatting standards, and QA process, and I'm now leading its next move, to Zendesk. Along the way I added AI-powered search, and help-center searches now reach a **97% Solution Quality Index**.
+I own the customer-facing and internal documentation for three product lines. I chose a new knowledge base platform and led the help center's migration to it, redesigning its information architecture, formatting standards, and QA process. Along the way I added AI-powered search, and help-center searches now reach a **97% Solution Quality Index**.
 
-I write for clinicians, office staff, and technical readers in a HIPAA-regulated environment and work with product managers so feature-launch materials and patch notes ship with every release. I also built a mental-health CPT code reference and led a rebranding and proofreading pass across the help center.
+I write for clinicians, office staff, and technical readers in a HIPAA-regulated environment and work with product managers so feature-launch materials and patch notes ship with every release. I also built a mental-health billing-code reference and led a rebranding and proofreading pass across the help center.
 </div>
 </div>
 

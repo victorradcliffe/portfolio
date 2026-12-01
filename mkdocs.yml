@@ -34,8 +34,11 @@ nav:
   - Home: index.md
   - Work samples:
       - samples/index.md
-      - "Case study: Help-center platform migration": samples/help-center-migration.md
-      - "Case study: Moving docs to GitHub": samples/docs-as-code-migration.md
+      - "Help-center platform migration": samples/help-center-migration.md
+      - "Moving documentation to GitHub": samples/docs-as-code-migration.md
+      - "Kitchen display system guide": samples/kitchen-display.md
+      - "Fixed-wireless trial FAQ": samples/wireless-trial-faq.md
+      - "How to build a bicycle": samples/bicycle-assembly.md
   - About: about.md
 markdown_extensions:
   - admonition
@@ -47,6 +50,8 @@ markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
   - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
 extra_css:
   - stylesheets/extra.css
 extra:

@@ -1,7 +1,15 @@
-# Case study: Moving documentation to GitHub
+---
+title: Moving documentation to GitHub
+kicker: Case study · Enterprise software
+summary: How I led a documentation team's move from a CRM-based publishing system to docs-as-code on GitHub, with a Python script doing the heavy lifting.
+tags: [Docs-as-code, Python, Git, Markdown]
+template: sample.html
+hide:
+  - navigation
+---
 
 !!! info "At a glance"
-    - **Where:** NCR, documentation for retail and financial software
+    - **Where:** A global retail and banking technology company
     - **My role:** Technical writer; led the publishing-platform move
     - **Scope:** Hundreds of knowledge base articles, support guides, UX copy, and release documents
     - **Result:** Documentation moved from Salesforce to GitHub through a scripted HTML-to-Markdown conversion, with minimal manual effort
@@ -20,7 +28,7 @@ I led the transition from Salesforce to GitHub as our documentation publishing p
 
 Converting hundreds of articles by hand wasn't realistic, so I wrote a Python script to convert the exported HTML to Markdown in bulk. The script did the repetitive work, and I reviewed the output and fixed edge cases by hand.
 
-Here's a simplified example of the approach. It's written for this portfolio and is not NCR's code:
+Here's a simplified example of the approach. It's written for this portfolio and is not the original code:
 
 ```python
 """Convert a folder of exported HTML articles to Markdown files."""
