@@ -1,6 +1,7 @@
 ---
 title: About
 template: about.html
+photo: assets/photo.jpg
 hide:
   - navigation
   - toc

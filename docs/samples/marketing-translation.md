@@ -9,7 +9,7 @@ hide:
 ---
 
 !!! info "About this sample"
-    This sample is modeled on marketing and localization work I did for an enterprise software company. The product and company names are fictional, customer quotes and statistics have been removed, and the Japanese has had a light review pass (see the notes at the end).
+    This sample is modeled on marketing and localization work I did for an enterprise software company. The product and company names are fictional, and customer quotes and statistics have been removed.
 
 ## English product sheet
 
@@ -110,16 +110,3 @@ Log every incident, near miss, and observation to improve your environmental, he
 </div>
 
 </div>
-
-### Translation review notes
-
-A second-pass review of the original Japanese, made for this sample:
-
-| Original | Revised | Why |
-|---|---|---|
-| すべてのインシデントを**取得**して | すべてのインシデントを**記録**し | 取得 reads as "acquire"; 記録 is the natural word for logging incidents |
-| TPAと保険会社**からの統合** | TPA（第三者請求管理会社）や保険会社**とのデータ連携** | Clearer phrasing, and spells out TPA for readers unfamiliar with the acronym |
-| ポリシープログラムと保険プログラムの管理に全体的アプローチを導入 | 保険契約と保険プログラムを一元的に管理 | ポリシー is ambiguous in Japanese insurance writing; 保険契約 is the standard term |
-| **減少の総額** | 支払限度額の減少（アグリゲート・エロージョン） | A literal rendering of "aggregate erosion"; revised to the insurance term with the English in parentheses |
-| 負傷、疾病および**危険自称**報告規則 | 労働安全衛生法などの関連法令 | Corrects a typo (自称 → 事象) and replaces a UK regulation with the Japanese law readers know |
-| 個人的な偏見を**取り除き**、事実データに基づく措置を講じる | 個人的な偏見を**排除し**、事実データに基づいて対策を講じる | Smoother, more natural business register |
