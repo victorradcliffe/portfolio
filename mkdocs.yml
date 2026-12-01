@@ -36,8 +36,6 @@ nav:
       - samples/index.md
       - "Help-center platform migration": samples/help-center-migration.md
       - "Moving documentation to GitHub": samples/docs-as-code-migration.md
-      - "Kitchen display system guide": samples/kitchen-display.md
-      - "Fixed-wireless trial FAQ": samples/wireless-trial-faq.md
       - "How to build a bicycle": samples/bicycle-assembly.md
   - About: about.md
 markdown_extensions:

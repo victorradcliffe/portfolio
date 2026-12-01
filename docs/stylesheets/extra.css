@@ -309,3 +309,6 @@ a.zf-back:hover { color: #fff; }
 }
 a.zf-back, .md-typeset a.zf-back { display: table; }
 .md-typeset .question > summary::after { background-color: var(--md-accent-fg-color); }
+.zf-card--soon { display: flex; flex-direction: column; padding: 1.4rem; border: 1px dashed var(--md-default-fg-color--lighter); border-radius: 1rem; opacity: 0.8; }
+.md-typeset .zf-card--soon h3 { margin: 0.5rem 0 0.4rem; font-size: 1.05rem; font-weight: 700; }
+.md-typeset .zf-card--soon p { margin: 0 0 0.9rem; font-size: 0.78rem; line-height: 1.6; }
