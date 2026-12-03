@@ -32,15 +32,6 @@ theme:
         name: Switch to light mode
 nav:
   - Home: index.md
-  - Work samples:
-      - samples/index.md
-      - "Help-center platform migration": samples/help-center-migration.md
-      - "Moving documentation to GitHub": samples/docs-as-code-migration.md
-      - "Kitchen display system guide": samples/kitchen-display.md
-      - "Rooftop wireless pilot FAQ": samples/wireless-pilot-faq.md
-      - "How to build a bicycle": samples/bicycle-assembly.md
-      - "Product marketing and Japanese translation": samples/marketing-translation.md
-      - "Law firm client magazine": samples/law-magazine.md
   - About: about.md
 markdown_extensions:
   - admonition
